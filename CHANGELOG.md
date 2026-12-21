@@ -1,5 +1,32 @@
 # Changelog
 
+## [0.4.2](https://github.com/tristantheb/mdn-macros-syntax/compare/v0.4.1...v0.4.2) (2026-12-21)
+
+
+### Miscellaneous
+
+* **deps-dev:** bump @types/node from 26.5.0 to 26.6.4 ([#255](https://github.com/tristantheb/mdn-macros-syntax/issues/255)) ([3d2927d](https://github.com/tristantheb/mdn-macros-syntax/commit/3d2927da4e4cef6aadec2a01e3340a5f6c4a96c6))
+* **deps-dev:** bump @types/node from 26.6.5 to 26.6.12 ([#282](https://github.com/tristantheb/mdn-macros-syntax/issues/282)) ([857220d](https://github.com/tristantheb/mdn-macros-syntax/commit/857220d0a4a2c30949f8dee38ca67fcf8823934e))
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#275](https://github.com/tristantheb/mdn-macros-syntax/issues/275)) ([6201637](https://github.com/tristantheb/mdn-macros-syntax/commit/620163712f61c1a6376f6600110a1c0cca66e9c9))
+* **deps-dev:** bump minimatch from 11.0.9 to 11.0.13 ([#280](https://github.com/tristantheb/mdn-macros-syntax/issues/280)) ([9b15176](https://github.com/tristantheb/mdn-macros-syntax/commit/9b15176752e2707b3ee7e6ceedc1d4974beecf36))
+* **deps-dev:** bump the eslint group across 1 directory with 3 updates ([#251](https://github.com/tristantheb/mdn-macros-syntax/issues/251)) ([8cfe591](https://github.com/tristantheb/mdn-macros-syntax/commit/8cfe591a0db641145f4710f6728496957e632ae2))
+* **deps-dev:** bump the eslint group across 1 directory with 3 updates ([#262](https://github.com/tristantheb/mdn-macros-syntax/issues/262)) ([a7c396f](https://github.com/tristantheb/mdn-macros-syntax/commit/a7c396f6c2b28215f99cd3449ef72ac1800511c2))
+* **deps-dev:** bump the eslint group across 1 directory with 4 updates ([#270](https://github.com/tristantheb/mdn-macros-syntax/issues/270)) ([74266ff](https://github.com/tristantheb/mdn-macros-syntax/commit/74266ffd68c96c59f2ddcf63ed1649116e1987e5))
+* **deps-dev:** bump the eslint group across 1 directory with 4 updates ([#284](https://github.com/tristantheb/mdn-macros-syntax/issues/284)) ([d05bd18](https://github.com/tristantheb/mdn-macros-syntax/commit/d05bd18e9ddf0fdeb9f43ef4eb4bd67f3cd56d73))
+* **deps:** bump actions/setup-node from 7.0.0 to 7.1.0 ([#258](https://github.com/tristantheb/mdn-macros-syntax/issues/258)) ([ba097e9](https://github.com/tristantheb/mdn-macros-syntax/commit/ba097e9df5e8cbfa68eb15f1d5732615b022f2c5))
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#277](https://github.com/tristantheb/mdn-macros-syntax/issues/277)) ([23fa27e](https://github.com/tristantheb/mdn-macros-syntax/commit/23fa27efd81614c4b8d38df36abf7ea60c34d00e))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#285](https://github.com/tristantheb/mdn-macros-syntax/issues/285)) ([bef80d7](https://github.com/tristantheb/mdn-macros-syntax/commit/bef80d7157773b00848f825bbe20a2f86e93da0a))
+* **deps:** bump node and npm version with all dependencies ([9012871](https://github.com/tristantheb/mdn-macros-syntax/commit/9012871a844e4d5329d8f152036da15e525f39c3))
+* **deps:** bump the codeql-action group across 1 directory with 2 updates ([#250](https://github.com/tristantheb/mdn-macros-syntax/issues/250)) ([8367b35](https://github.com/tristantheb/mdn-macros-syntax/commit/8367b35f1927835e81d755c198a4f24c8ae14144))
+* **deps:** bump the codeql-action group with 2 updates ([#261](https://github.com/tristantheb/mdn-macros-syntax/issues/261)) ([13717cc](https://github.com/tristantheb/mdn-macros-syntax/commit/13717cc298e510c3be876c306166495d75915e78))
+* **deps:** bump the codeql-action group with 2 updates ([#267](https://github.com/tristantheb/mdn-macros-syntax/issues/267)) ([3b36520](https://github.com/tristantheb/mdn-macros-syntax/commit/3b3652006ef09bfda97f01437dc4abadf503bb0a))
+* **deps:** bump the codeql-action group with 2 updates ([#276](https://github.com/tristantheb/mdn-macros-syntax/issues/276)) ([b051451](https://github.com/tristantheb/mdn-macros-syntax/commit/b051451427ed91ab99868646061cfa7f14787bd5))
+
+
+### CI/CD changes
+
+* **dependabot:** set update interval to monday 8a.m ce(s)t ([98ac847](https://github.com/tristantheb/mdn-macros-syntax/commit/98ac847e2ac2068de07ff36f35d3840db742cb98))
+
 ## [0.4.1](https://github.com/tristantheb/mdn-macros-syntax/compare/v0.4.0...v0.4.1) (2026-09-07)
 
 
